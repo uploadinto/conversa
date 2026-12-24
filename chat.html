@@ -1,11 +1,14 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chat · Conversa</title>
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content"><title>Chat · Conversa</title>
+<meta http-equiv="Content-Security-Policy" content="img-src 'self' data: blob: https://*.xmpp.jp">
 <link rel="stylesheet" href="converse.min.css">
-<style>html,body,converse-root{display:block;height:100%;margin:0}</style><body><converse-root></converse-root>
+<link rel="stylesheet" href="mobile.css"><body><converse-root></converse-root>
 <script type="module">
 import converse from './converse.min.js'
+import "./mobile.js"
 converse.initialize({
-view_mode:'embedded',i18n:'pt_BR',theme:'dracula',
+view_mode:'fullscreen',i18n:'pt_BR',theme:'dracula',
 locked_domain:'xmpp.jp',bosh_service_url:'https://api.xmpp.jp/http-bind/',
+assets_path:'.',discover_connection_methods:false,allow_contact_requests:true,show_send_button:true,show_only_online_users:false,
 allow_registration:false,allow_anonymous_login:false,allow_public_bookmarks:false,
 omemo_default:true,play_sounds:false,show_controlbox_by_default:true
 })
