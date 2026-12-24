@@ -1,0 +1,60 @@
+:root{color-scheme:dark;--mint:#73efca;--night:#091218;--line:#30464f}
+html,body,body.converse-fullscreen,body converse-root.conversejs{display:block;margin:0!important;padding:0!important;width:100%!important;height:100%!important;max-width:none!important;background:var(--night);overflow:hidden}
+body.converse-fullscreen{height:var(--screen,100dvh)!important}
+body .conversejs{font-family:system-ui,sans-serif;--chat-background:#0c171e;--chat-color:#f1f8fa;--link-color:var(--mint);--chat-head-color:#f1f8fa;--chat-head-background:#12262e;--controlbox-background:#101e26;--controlbox-text-color:#e4f4f3;--chat-textarea-background:#152831;--chat-textarea-color:#fff;--chat-toolbar-color:#cbe1e2;--message-text-color:#edf7fa;--chat-head-height:58px}
+body .conversejs .logged-out .controlbox-pane{background:radial-gradient(ellipse at top,#193c40,transparent 65%),var(--night)!important;overflow:auto!important;align-items:center!important;justify-content:flex-start!important;padding:20px 16px!important;gap:0!important}
+body .conversejs .logged-out .controlbox-pane>*{flex:none!important}
+body .conversejs converse-brand-logo{display:none!important}
+body .conversejs .logged-out converse-login-form{width:min(100%,390px)!important;max-width:none!important;margin:0 auto auto!important;padding:0!important;background:transparent!important;color:#eefaf9!important}
+body .conversejs #converse-login{width:100%!important;padding:0!important;margin:0!important;color:#eefaf9}
+body .conversejs #converse-login :is(.form-control,.input-group-text){min-height:50px;background:#12232c;color:white;border-color:#405862;font-size:16px}
+body .conversejs #converse-login .input-group-text{color:#a5c9ca}
+body .conversejs #converse-login :focus{box-shadow:0 0 0 3px #73efca45;border-color:var(--mint)}
+body .conversejs #converse-login input::placeholder{color:#9ab2ba}
+body .conversejs #converse-login .btn-primary,body .conversejs #converse-login [type=submit],body .conversejs #friend{background:var(--mint)!important;color:#092824!important;font:700 16px system-ui;border:0!important;border-radius:14px;width:100%!important;min-height:48px;cursor:pointer}
+body .conversejs .welcome{width:min(100%,390px);margin:auto auto 22px;font:15px/1.45 system-ui;color:#bed3d6}
+body .conversejs .welcome a,body .conversejs .signup{display:block;color:var(--mint);font:600 15px/44px system-ui;text-decoration:none}
+body .conversejs .signup{text-align:center}
+body .conversejs .welcome strong{display:block;font:bold 32px/1.3 system-ui;color:white;letter-spacing:-1px;margin:10px 0}
+body .conversejs #friend{width:calc(100% - 24px)!important;display:block;margin:12px;flex-shrink:0}
+body .conversejs .form-check-input:checked{background-color:#167360;border-color:#57daba}
+body .conversejs :is(input,textarea,select){font-size:16px!important}
+body .conversejs .chat-msg__text{overflow-wrap:anywhere;font-size:16px;line-height:1.45}
+body .conversejs .chat-message-form{padding-bottom:env(safe-area-inset-bottom)}
+body .conversejs converse-roster-contact .open-chat{min-height:46px;align-items:center}
+body .conversejs .modal-dialog{max-width:min(480px,calc(100vw - 24px));margin:12px auto}
+@media(max-width:767px){
+ body .conversejs .chatbox{max-width:100vw!important;min-width:0!important}
+ body .conversejs .chatbox .box-flyout{border:0!important}
+ body .conversejs .chatbox-btn,body .conversejs .chat-toolbar button{min-height:40px}
+ body .conversejs .modal-body{overflow-wrap:anywhere}
+}
+body .conversejs .logged-out .controlbox-pane{padding-inline:16px!important;box-sizing:border-box;align-items:center!important}
+body .conversejs .logged-out converse-login-form{display:flex!important;flex-direction:column!important}
+body .conversejs .signup{order:2}
+body converse-root.conversejs{inset:0!important;height:var(--screen,100dvh)!important}
+body .conversejs :is(.modal-header,.modal-body .btn-primary){background:var(--mint)!important;color:#092824!important}
+body .conversejs .modal-content{background:#12232c!important;color:white;border-radius:18px}
+body .conversejs .modal-body{padding:20px!important}
+body .conversejs .modal-body form{padding:0!important;margin:0!important}
+body .conversejs .modal-body :is(input,.btn){min-height:46px;border-radius:10px}
+body .conversejs .modal-body .btn-primary{width:100%;font-weight:700}
+body .conversejs :is(.controlbox-pane,.flyout,.chat-content,.chat-body){background-color:#101e26!important}
+body .conversejs .controlbox-heading a{color:#8fe7d2!important}
+body .conversejs .chat-head{background:#19313a!important}
+body .conversejs .modal-content{max-height:calc(var(--screen,100dvh) - 24px);overflow:auto}
+body .conversejs :is(converse-footer,.logged-out converse-controlbox-navbar){display:none!important}
+body .conversejs .logged-out converse-login-form{display:block!important;height:auto!important;min-height:0!important}
+body .conversejs .signup{margin-top:10px}
+body .conversejs .modal-content .modal-body .add-xmpp-contact{width:100%!important}
+body .conversejs .modal-content .modal-body .btn-primary{border:none!important}
+@media(max-width:767px){
+ body .conversejs .chatbox .box-flyout{max-height:var(--screen,100dvh)!important}
+ body .conversejs .chatbox .chat-head{padding-top:env(safe-area-inset-top)}
+}
+body .conversejs .logged-out converse-login-form{margin-bottom:0!important}
+body .conversejs .controlbox-pane>.signup{margin:8px auto auto}
+@media(max-height:520px){
+ body .conversejs .welcome strong{font-size:23px;margin:0}
+ body .conversejs .welcome{margin-bottom:8px}
+}
