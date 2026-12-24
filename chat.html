@@ -5,7 +5,11 @@
 <script type="module">
 import converse from './converse.min.js'
 import "./mobile.js"
+converse.plugins.add('conversa-session',{initialize(){
+ this._converse.api.listen.on('logout',()=>location.replace('./'))
+}})
 converse.initialize({
+whitelisted_plugins:['conversa-session'],
 view_mode:'fullscreen',i18n:'pt_BR',theme:'dracula',
 locked_domain:'xmpp.jp',bosh_service_url:'https://api.xmpp.jp/http-bind/',
 assets_path:'.',discover_connection_methods:false,allow_contact_requests:true,show_send_button:true,show_only_online_users:false,
