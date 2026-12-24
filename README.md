@@ -16,9 +16,9 @@ O projeto conversa na Vercel está conectado ao ramo main de uploadinto/conversa
 
 ## Conversar
 
-Crie uma conta externa no Disroot e aguarde a aprovação se solicitada. Volte e digite apenas a parte anterior a @disroot.org e a senha. Adicione o endereço XMPP completo da outra pessoa. Use somente uma instalação confiável e marque dispositivo confiável apenas em aparelho pessoal. Verifique o cadeado OMEMO e compare as impressões digitais por outro canal. O servidor ainda vê metadados. Não envie dados sensíveis se o cadeado estiver aberto.
+Crie uma conta externa no [XMPP.jp](https://www.xmpp.jp/signup). Volte e digite apenas a parte anterior a @xmpp.jp e a senha. Adicione o endereço XMPP completo da outra pessoa. Use somente uma instalação confiável e marque dispositivo confiável apenas em aparelho pessoal. Verifique o cadeado OMEMO e compare as impressões digitais por outro canal. O servidor ainda vê metadados. Não envie dados sensíveis se o cadeado estiver aberto.
 
-A Vercel entrega a interface. O navegador conecta diretamente ao Disroot. Cadastro, disponibilidade, compatibilidade com a origem da página e retenção dependem do provedor. Não há servidor XMPP próprio.
+A Vercel entrega a interface. O navegador conecta diretamente ao XMPP.jp via BOSH sobre HTTPS. Cadastro, disponibilidade, compatibilidade com a origem da página e retenção dependem do provedor. Não há servidor XMPP próprio.
 
 ## Testar localmente
 
