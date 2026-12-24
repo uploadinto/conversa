@@ -1,5 +1,7 @@
 # Conversa
 
+[Abrir o Conversa](https://conversa-eight-ruddy.vercel.app/)
+
 Cliente web XMPP em português sob MPL 2.0. Usa Converse.js 14.0.1, https://github.com/conversejs/converse.js . O build verifica o pacote npm e hospeda os arquivos localmente.
 
 ## Publicar
