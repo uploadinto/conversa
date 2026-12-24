@@ -4,7 +4,11 @@
 
 Cliente web XMPP em português sob MPL 2.0. Usa Converse.js 14.0.1, https://github.com/conversejs/converse.js . O build verifica o pacote npm e hospeda os arquivos localmente.
 
-## Publicar
+## Atualizações
+
+O projeto conversa na Vercel está conectado ao ramo main de uploadinto/conversa. Confira o resultado de cada alteração na aba Deployments.
+
+## Publicar em outra conta
 
 1. Envie os arquivos extraídos para a raiz do repositório conversa.
 2. Em https://vercel.com/new importe o repositório pessoal e selecione Other. Mantenha a raiz padrão. vercel.json define bash build.sh e saída public. Clique em Deploy.
