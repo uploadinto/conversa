@@ -1,0 +1,12 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chat · Conversa</title>
+<link rel="stylesheet" href="converse.min.css">
+<style>html,body,converse-root{display:block;height:100%;margin:0}</style><body><converse-root></converse-root>
+<script type="module">
+import converse from './converse.min.js'
+converse.initialize({
+view_mode:'embedded',i18n:'pt_BR',theme:'dracula',
+locked_domain:'disroot.org',websocket_url:'wss://disroot.org/ws',
+allow_registration:false,allow_anonymous_login:false,allow_public_bookmarks:false,
+omemo_default:true,play_sounds:false,show_controlbox_by_default:true
+})
+</script></body></html>
